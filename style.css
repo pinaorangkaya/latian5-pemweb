@@ -1,0 +1,35 @@
+body{
+    display: grid;
+    height: 100vh;
+    margin: 0;
+
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr auto;
+
+    grid-template-areas: 
+        "header"
+        "article"
+        "footer";
+}
+
+.page-header{
+    grid-area: header;
+    background-color: rgb(231, 255, 255);
+}
+
+.main-article{
+    grid-area: article;
+    background-color: rgb(178, 255, 209);
+}
+
+.page-footer{
+    grid-area: footer;
+    background-color: rgb(238, 220, 255);
+}
+
+#gambar-artikel{
+    float: left;
+    width: 50px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+}
